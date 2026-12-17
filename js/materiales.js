@@ -316,7 +316,7 @@ const MATERIALES_BASE = {
       temas: ['Vistas'],
       actividades: [
         { 
-          ombre: 'Actividad 1', 
+          nombre: 'Actividad 1', 
           archivos: [
             { nombre: 'Leccion1', ruta: 'assets/pdfs/leccion1.pdf' },
             { nombre: 'Leccion2', ruta: 'assets/pdfs/leccion2.pdf' },
@@ -338,14 +338,38 @@ const MATERIALES_BASE = {
       subtitulo: 'Propiedades ACID',
       descripcion: 'Atomicidad.',
       temas: ['ACID'],
-      actividades: [{ nombre: 'Actividad 1', archivos: [{ nombre: 'Teoría', ruta: 'assets/pdfs/u4-s1-teoria.pdf' }] }]
+      actividades: [
+        { 
+          nombre: 'Actividad 1',
+          archivos: [
+            { nombre: 'TEMA 1: MONITOREO Y DIAGNOSTICO DE CONSULTAS EN SQL SERVER', ruta: 'assets/pdfs/monitoreo_diagnostico.pdf' },
+            { nombre: 'TEMA 2: ESTADISTICAS E INDICES', ruta: 'assets/pdfs/estadisticas_indices.pdf' },
+            { nombre: 'TEMA 3: TRANSACCIONES Y BLOQUEOS ', ruta: 'assets/pdfs/transacciones_bloqueos.pdf' },
+            { nombre: 'TEMA 4: ANALISIS DE PLANES DE EJECUCION', ruta: 'assets/pdfs/analisis_de_planes_de_ejecucion.pdf' },
+            { nombre: 'TEMA 5: OPTIMIZACION DE CONSULTAS T-SQL', ruta: 'assets/pdfs/optimizacion_de_consultas.pdf' },
+            { nombre: 'TEMA 6: CONTROL DE RECURSOS CON RESOURCE GOVERNOR ', ruta: 'assets/pdfs/control_de_recursos_con_Resource_Governor.pdf' }
+          ] 
+        }
+      ]
     },
     {
       titulo: 'Semana 14',
       subtitulo: 'Control de concurrencia',
       descripcion: 'Bloqueos.',
       temas: ['Concurrencia'],
-      actividades: [{ nombre: 'Actividad 1', archivos: [{ nombre: 'Teoría', ruta: 'assets/pdfs/u4-s2-teoria.pdf' }] }]
+      actividades: [
+        { 
+          nombre: 'Actividad 1',
+           archivos: [
+            { nombre: 'INFORME', ruta: 'assets/pdfs/Informe_Profesional_Leccion_1.1_Tuning.pdf' },
+            { nombre: 'INFORME', ruta: 'assets/pdfs/Informe_Profesional_Leccion_1.2_Procesamiento_SQL.pdf' },
+            { nombre: 'INFORME', ruta: 'assets/pdfs/Informe_Profesional_Leccion_1.3_Rendimiento_SQL.pdf' },
+            { nombre: 'SINTESIS', ruta: 'assets/pdfs/Sintesis_Profesional_Infografia_Leccion_1.1_Illidan.pdf' },
+            { nombre: 'SINTESIS', ruta: 'assets/pdfs/Sintesis_Profesional_Infografia_Leccion_1.2_Frostmourne.pdf' },
+            { nombre: 'SINTESIS', ruta: 'assets/pdfs/Sintesis_Profesional_Infografia_Leccion_1.3_Azzinoth.pdf' }
+          ] 
+        }
+      ]
     },
     {
       titulo: 'Semana 15',
@@ -359,7 +383,35 @@ const MATERIALES_BASE = {
       subtitulo: 'Triggers',
       descripcion: 'Automatización.',
       temas: ['Triggers'],
-      actividades: [{ nombre: 'Actividad 1', archivos: [{ nombre: 'Teoría', ruta: 'assets/pdfs/u4-s4-teoria.pdf' }] }]
+      actividades: [
+        { 
+          nombre: 'Actividad 1',
+           archivos: [
+            { nombre: 'TEMA 1', ruta: 'assets/pdfs/Tema_01_Fundamentos_de_bases_de_datos_NoSQL_y_MongoDB.pdf' },
+            { nombre: 'TEMA 2', ruta: 'assets/pdfs/Tema_02_Modelado_de_documentos_JSON_y_BSON.pdf' },
+            { nombre: 'TEMA 3', ruta: 'assets/pdfs/Tema_03_Operaciones_CRUD_en_MongoDB.pdf' },
+            { nombre: 'TEMA 4', ruta: 'assets/pdfs/Tema_04_Consultas_filtros_y_operadores.pdf' },
+            { nombre: 'TEMA 5', ruta: 'assets/pdfs/Tema_05_Diseno_de_esquemas_de_datos.pdf' },
+            { nombre: 'TEMA 6', ruta: 'assets/pdfs/Tema_06_Indices_y_optimizacion_de_consultas.pdf' },
+            { nombre: 'TEMA 7', ruta: 'assets/pdfs/Tema_07_Fundamentos_de_agregacion_en_MongoDB.pdf' },
+            { nombre: 'TEMA 8', ruta: 'assets/pdfs/Tema_08_Agregaciones_avanzadas_y_verificacion_de_resultados.pdf' },
+            { nombre: 'TEMA 9', ruta: 'assets/pdfs/Tema_09_Fundamentos_de_integracion_Backend_y_MongoDB.pdf' },
+            { nombre: 'TEMA 10', ruta: 'assets/pdfs/Tema_10_Desarrollo_de_servicios_web_y_operaciones_CRUD.pdf' },
+            
+            { nombre: 'INFOGRAFIA 1_1', ruta: 'assets/pdfs/Infografia_1_1_Fundamentos_del_monitoreo_y_SQL_Server_Profil.pdf' },
+            { nombre: 'INFOGRAFIA 1_2', ruta: 'assets/pdfs/Infografia_1_2_Extended_Events_y_diagnostico_de_consultas.pdf' },
+            { nombre: 'INFOGRAFIA 2_1', ruta: 'assets/pdfs/Infografia_2_1_Fundamentos_de_estadisticas_y_creacion_de_ind.pdf' },
+            { nombre: 'INFOGRAFIA 2_2', ruta: 'assets/pdfs/Infografia_2_2_Fragmentacion_y_mantenimiento_de_indices.pdf' },
+            { nombre: 'INFOGRAFIA 3_1', ruta: 'assets/pdfs/Infografia_3_1_Transacciones_y_propiedades_ACID.pdf' },
+            { nombre: 'INFOGRAFIA 3_2', ruta: 'assets/pdfs/Infografia_3_2_Bloqueos_concurrencia_y_diagnostico_de_sesion.pdf' },
+            { nombre: 'INFOGRAFIA 4_1', ruta: 'assets/pdfs/Infografia_4_1_Plan_de_ejecucion_estimado_y_real.pdf' },
+            { nombre: 'INFOGRAFIA 5_1', ruta: 'assets/pdfs/Infografia_5_1_Tecnicas_de_optimizacion_de_consultas.pdf' },
+            { nombre: 'INFOGRAFIA 6_1', ruta: 'assets/pdfs/Infografia_6_1_Fundamentos_de_Resource_Governor.pdf' }
+
+            
+          ] 
+        }
+      ]
     }
   ]
 };
